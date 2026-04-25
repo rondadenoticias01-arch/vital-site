@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vital Serviços de Enfermagem - Barretos</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f9fc;
+    color:#222;
+}
+
+header{
+    background:linear-gradient(90deg,#0077b6,#00b4d8);
+    color:white;
+    padding:20px;
+}
+
+.topo{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:120px;
+    height:auto;
+    border-radius:12px;
+    background:white;
+    padding:6px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logo h1{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1600&q=80') center/cover;
+    height:520px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero .box{
+    background:rgba(0,0,0,0.55);
+    padding:40px;
+    border-radius:15px;
+    max-width:700px;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#00b4d8;
+    color:white;
+    padding:15px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+h3{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:40px;
+    color:#0077b6;
+}
+
+.servicos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.card h4{
+    margin-bottom:15px;
+    color:#0096c7;
+}
+
+.sobre{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.sobre img{
+    width:100%;
+    border-radius:15px;
+}
+
+.contato{
+    background:#0077b6;
+    color:white;
+    text-align:center;
+    border-radius:15px;
+    padding:40px;
+}
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h2{
+    font-size:30px;
+}
+
+.sobre{
+    grid-template-columns:1fr;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    display:block;
+    margin:10px 0;
+}
+
+.logo{
+    flex-direction:column;
+    text-align:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="topo">
+
+<div class="logo">
+<img src="7c37b9c0-0c37-465e-98d6-bee6074ac314.png" alt="Vital Serviços de Enfermagem">
+<div>
+<h1>Vital Serviços de Enfermagem</h1>
+<p>Barretos - SP</p>
+</div>
+</div>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Sobre</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero" id="inicio">
+<div class="box">
+<h2>Cuidado Profissional Onde Você Precisar</h2>
+<p>Atendimento hospitalar e domiciliar com equipe treinada para oferecer segurança, carinho e suporte completo aos pacientes.</p>
+<a href="#contato" class="btn">Solicitar Atendimento</a>
+</div>
+</section>
+
+<section id="servicos">
+<div class="container">
+<h3>Nossos Serviços</h3>
+
+<div class="servicos">
+
+<div class="card">
+<h4>Atendimento Domiciliar</h4>
+<p>Assistência personalizada no conforto da sua casa.</p>
+</div>
+
+<div class="card">
+<h4>Plantões Hospitalares</h4>
+<p>Acompanhamento e suporte ao paciente em hospitais.</p>
+</div>
+
+<div class="card">
+<h4>Cuidados Pós-Cirúrgicos</h4>
+<p>Monitoramento profissional durante a recuperação.</p>
+</div>
+
+<div class="card">
+<h4>Aplicação de Medicamentos</h4>
+<p>Administração correta conforme prescrição médica.</p>
+</div>
+
+<div class="card">
+<h4>Curativos</h4>
+<p>Procedimentos técnicos com segurança e higiene.</p>
+</div>
+
+<div class="card">
+<h4>Acompanhamento de Idosos</h4>
+<p>Cuidado humanizado e atenção diária.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="sobre">
+<div class="container">
+<h3>Quem Somos</h3>
+
+<div class="sobre">
+
+<div>
+<p style="font-size:18px; line-height:1.8;">
+A <strong>Vital Serviços de Enfermagem</strong> é referência em Barretos no atendimento hospitalar e domiciliar. Nossa equipe atua com dedicação, responsabilidade e carinho.
+</p>
+<br>
+<p style="font-size:18px; line-height:1.8;">
+Nosso objetivo é oferecer tranquilidade às famílias e cuidado de excelência aos pacientes.
+</p>
+</div>
+
+<div>
+<img src="7c37b9c0-0c37-465e-98d6-bee6074ac314.png" alt="Vital">
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="container">
+<div class="contato">
+<h3 style="color:white;">Entre em Contato</h3>
+<p style="font-size:20px; margin-bottom:20px;">
+Solicite atendimento agora mesmo.
+</p>
+<p><strong>WhatsApp:</strong> (17) 98193-5911</p>
+<p><strong>Barretos - São Paulo</strong></p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Vital Serviços de Enfermagem - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
